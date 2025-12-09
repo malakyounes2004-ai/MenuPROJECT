@@ -1,0 +1,16 @@
+.menu-card {
+  border-left: 4px solid transparent;
+  transition: border-left-color 0.3s ease;
+}
+
+.menu-card:hover {
+  border-left-color: var(--bs-primary);
+}
+
+.card-img-top {
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover .card-img-top {
+  transform: scale(1.05);
+} 

@@ -1,0 +1,9 @@
+.form-card {
+  border-top: 4px solid var(--bs-primary);
+}
+
+.form-card .card-header {
+  background-color: var(--bs-dark);
+  color: var(--bs-primary);
+  font-weight: 700;
+} 

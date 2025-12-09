@@ -1,0 +1,34 @@
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+      <div class="card shadow-sm form-card">
+        <div class="card-header">
+          <h2 class="mb-0">Add New Menu Item</h2>
+        </div>
+        <div class="card-body">
+          <form (ngSubmit)="addItem()">
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input [(ngModel)]="menuItem.name" id="name" name="name" type="text" class="form-control" placeholder="Enter item name" required />
+            </div>
+            <div class="mb-3">
+              <label for="price" class="form-label">Price</label>
+              <input [(ngModel)]="menuItem.price" id="price" name="price" type="number" class="form-control" placeholder="Enter item price" required />
+            </div>
+            <div class="mb-3">
+              <label for="description" class="form-label">Description</label>
+              <textarea [(ngModel)]="menuItem.description" id="description" name="description" class="form-control" placeholder="Enter item description" required></textarea>
+            </div>
+            <div class="mb-3">
+              <label for="image" class="form-label">Image</label>
+              <input id="image" type="file" (change)="onFileSelected($event)" class="form-control" required />
+            </div>
+            <div class="d-grid">
+              <button type="submit" class="btn btn-primary">Add Menu Item</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

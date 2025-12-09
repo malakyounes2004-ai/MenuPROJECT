@@ -1,0 +1,15 @@
+.form-card {
+  border-top: 4px solid var(--bs-primary);
+}
+
+.form-card .card-header {
+  background-color: var(--bs-dark);
+  color: var(--bs-primary);
+  font-weight: 700;
+}
+
+.list-group-item {
+  background-color: var(--bs-dark) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: var(--bs-light) !important;
+} 

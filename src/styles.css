@@ -1,0 +1,121 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+  --primary-bg: #111111;
+  --secondary-bg: #181818;
+  --accent: #ff6700;
+  --accent-light: #ffa533;
+  --text-main: #fff;
+  --text-muted: #cccccc;
+  --border-radius: 14px;
+  --transition: 0.3s cubic-bezier(.4,0,.2,1);
+  --bs-primary: #ff6a00;
+  --bs-primary-rgb: 255, 106, 0;
+  --bs-secondary: #6c757d;
+  --bs-dark: #1a1a1a;
+  --bs-light: #f8f9fa;
+  --bs-body-color: #f8f9fa;
+  --bs-body-bg: #121212;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  background: var(--primary-bg);
+  color: var(--text-main);
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  background-color: #121212 !important;
+  color: #f8f9fa !important;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--accent-light);
+}
+
+button, .btn {
+  background: linear-gradient(45deg, var(--accent), var(--accent-light));
+  color: var(--primary-bg);
+  border: none;
+  border-radius: 30px;
+  padding: 12px 28px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(255, 103, 0, 0.2);
+  transition: background var(--transition), transform var(--transition);
+}
+
+button:hover, .btn:hover {
+  background: linear-gradient(45deg, var(--accent-light), var(--accent));
+  transform: scale(1.05);
+}
+
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(var(--bs-primary-rgb), 0.3);
+}
+
+.card {
+  background-color: var(--bs-dark) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(var(--bs-primary-rgb), 0.5);
+}
+
+.form-control {
+  background-color: #2c2c2c;
+  border: 1px solid #444;
+  color: var(--bs-light);
+}
+
+.form-control:focus {
+  background-color: #2c2c2c;
+  color: var(--bs-light);
+  border-color: var(--bs-primary);
+  box-shadow: 0 0 0 0.25rem rgba(var(--bs-primary-rgb), 0.25);
+}
+
+.navbar-dark {
+  background-color: rgba(26, 26, 26, 0.9) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  background: #1a1a1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--bs-primary);
+}

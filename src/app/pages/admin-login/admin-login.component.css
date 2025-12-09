@@ -1,0 +1,10 @@
+.login-welcome-panel {
+  background: linear-gradient(-45deg, #ff6a00, #ff8c42);
+}
+
+.login-form-container {
+  background-color: var(--bs-dark);
+  padding: 3rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+} 
